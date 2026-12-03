@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bubblegum — Your agent needs you? You'll know.</title>
+<meta name="description" content="Bubblegum is a macOS app that keeps every Claude Code, Codex and Gemini session named, sorted and in one window.">
+<meta name="theme-color" content="#FF4D8D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="bubble bubble--a" aria-hidden="true"></div>
+  <div class="bubble bubble--b" aria-hidden="true"></div>
+  <div class="bubble bubble--c" aria-hidden="true"></div>
+
+  <header class="wrap nav">
+    <a href="#top" class="brand">
+      <svg width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><rect x="40" y="40" width="944" height="944" rx="210" fill="#4A0E2B"/><polyline points="230,362 390,512 230,662" fill="none" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/><circle cx="650" cy="512" r="172" fill="#FF4D8D"/></svg>
+      <span>bubblegum</span>
+    </a>
+    <span class="nav__spacer"></span>
+    <a href="https://github.com/[ORG]/bubblegum" class="nav__link">GitHub ↗</a>
+    <a href="#download" class="btn btn--ink btn--sm">Get it for Mac</a>
+  </header>
+
+  <div id="top" class="wrap hero__body">
+    <div class="hero__copy">
+      <h1>Your agent needs you?<br>You'll know.</h1>
+      <p class="lead">Bubblegum is a macOS app that keeps every Claude Code, Codex and Gemini session named, sorted and in one window, and pops a notification the second one is waiting on you.</p>
+      <div class="actions">
+        <a href="#download" class="btn btn--white btn--pop">Download for macOS</a>
+        <a href="https://github.com/[ORG]/bubblegum" class="btn btn--outline">GitHub ↗</a>
+      </div>
+      <code class="install"><span class="install__prompt">$ </span>brew install --cask bubblegum</code>
+    </div>
+
+    <ul class="toasts" aria-label="Example notifications">
+      <li class="toast toast--1">
+        <svg class="toast__icon" width="40" height="40" viewBox="0 0 1024 1024" aria-hidden="true"><rect x="40" y="40" width="944" height="944" rx="210" fill="#F0186F"/><polyline points="230,362 390,512 230,662" fill="none" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/><circle cx="650" cy="512" r="172" fill="#FFFFFF"/></svg>
+        <span class="toast__text">
+          <span class="toast__title">API migration<span class="toast__time">now</span></span>
+          <span class="toast__body">Codex · Needs permission: Bash(npm i)</span>
+        </span>
+      </li>
+      <li class="toast toast--2">
+        <svg class="toast__icon" width="40" height="40" viewBox="0 0 1024 1024" aria-hidden="true"><rect x="40" y="40" width="944" height="944" rx="210" fill="#F0186F"/><polyline points="230,362 390,512 230,662" fill="none" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/><circle cx="650" cy="512" r="172" fill="#FFFFFF"/></svg>
+        <span class="toast__text">
+          <span class="toast__title">Parser refactor<span class="toast__time">2m</span></span>
+          <span class="toast__body">Claude · Done, tests pass. Your turn.</span>
+        </span>
+      </li>
+      <li class="toast toast--3">
+        <svg class="toast__icon" width="40" height="40" viewBox="0 0 1024 1024" aria-hidden="true"><rect x="40" y="40" width="944" height="944" rx="210" fill="#F0186F"/><polyline points="230,362 390,512 230,662" fill="none" stroke="#FFFFFF" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/><circle cx="650" cy="512" r="172" fill="#FFFFFF"/></svg>
+        <span class="toast__text">
+          <span class="toast__title">Landing page<span class="toast__time">12m</span></span>
+          <span class="toast__body">Gemini · Done, updated hero section</span>
+        </span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<main>
+  <section class="wrap steps-section">
+    <h2 class="h2-xl">Claude, Codex and Gemini all running. Zero idea which one finished?</h2>
+    <ol class="steps">
+      <li class="step step--1">
+        <span class="step__n">1</span>
+        <h3>Name it</h3>
+        <p>Every session gets a real name instead of "zsh — 3". Rename it whenever the work changes.</p>
+        <span class="chip">API migration</span>
+      </li>
+      <li class="step step--2">
+        <span class="step__n">2</span>
+        <h3>Walk away</h3>
+        <p>Green means your turn, amber means working, pink means it is stuck on a question.</p>
+        <span class="chip">● Needs you</span>
+      </li>
+      <li class="step step--3">
+        <span class="step__n">3</span>
+        <h3>Get popped</h3>
+        <p>A macOS notification when a session finishes or asks for permission. Click it, you are there.</p>
+        <span class="chip">⌘ click to jump</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap groups-section">
+    <div class="groups-copy">
+      <h2 class="h2-lg">Sorted by project, colored by mood.</h2>
+      <p>Start a session in a new folder and Bubblegum offers to make a group for it. Give it a color, and every session from that folder lands there.</p>
+      <ul class="ticks">
+        <li>⌘F to find any session by name</li>
+        <li>Archive what's done, unarchive when it isn't</li>
+        <li>Dark or light, your font size, nothing else to set up</li>
+      </ul>
+    </div>
+    <div class="groups" aria-label="Example session groups">
+      <div class="group">
+        <span class="group__name"><span class="swatch" style="background:#FF4D8D"></span>DATA MIGRATION</span>
+        <span class="row"><span class="dot dot--idle"></span>Users table backfill</span>
+        <span class="row"><span class="dot dot--working"></span>Postgres schema diff</span>
+      </div>
+      <div class="group">
+        <span class="group__name"><span class="swatch" style="background:#C77DFF"></span>PLANNING</span>
+        <span class="row"><span class="dot dot--waiting"></span>Q1 roadmap draft</span>
+      </div>
+      <div class="group">
+        <span class="group__name"><span class="swatch" style="background:#FFB020"></span>SCRIPTS</span>
+        <span class="row"><span class="dot dot--idle"></span>Backup script</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="download" class="download">
+  <div class="download__bubble" aria-hidden="true"></div>
+  <div class="wrap download__body">
+    <h2>Pop it open.</h2>
+    <p>A native macOS app for Claude Code, Codex and Gemini CLI.</p>
+    <div class="actions actions--center">
+      <a href="#top" class="btn btn--ink">Download for macOS</a>
+      <a href="https://github.com/[ORG]/bubblegum" class="btn btn--outline">Star on GitHub ↗</a>
+    </div>
+    <code class="install install--big"><span class="install__prompt">$ </span>brew install --cask bubblegum</code>
+    <span class="fine">Requires macOS [VERSION]</span>
+  </div>
+</section>
+
+</body>
+</html>
