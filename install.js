@@ -1,7 +1,7 @@
 // Copy button for the `brew install` chips, plus Umami `brew-copy` tracking.
 // Tracks both the Copy button and a manual select + ⌘C on the command.
 (function () {
-  var COMMAND = 'brew install --cask bubblegum';
+  var COMMAND = 'brew install --cask bubblegum-sh/tap/bubblegum';
 
   function track(location) {
     if (window.umami && typeof window.umami.track === 'function') {
