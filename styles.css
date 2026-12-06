@@ -172,20 +172,52 @@ p { margin: 0; }
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
-  .nav { gap: 16px; }
-  .nav__link { display: none; }
-  .hero__body { gap: 40px; padding-top: 32px; padding-bottom: 72px; }
-  .hero h1 { letter-spacing: -2px; }
-  .lead { font-size: 18px; }
-  .actions .btn { flex: 1 1 100%; }
-  .toast--1 { transform: rotate(-2deg); }
-  .toast--2 { transform: rotate(1.5deg); }
-  .steps-section { gap: 40px; padding-top: 72px; }
+  .nav { gap: 8px; padding-top: 14px; padding-bottom: 14px; }
+  .nav__link { padding: 10px 6px; font-size: 14px; }
+  .nav__cta { display: none; }
+  .brand { gap: 8px; font-size: 19px; }
+  .brand svg { width: 30px; height: 30px; }
+  .hero__body { flex-direction: column; align-items: stretch; gap: 32px; padding-top: 36px; padding-bottom: 48px; }
+  .hero__copy { flex: none; gap: 20px; }
+  .hero h1 { font-size: 48px; letter-spacing: -2px; }
+  .hero h1 br { display: none; }
+  .lead { font-size: 17px; }
+  .actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  .actions .btn { flex: none; padding: 16px; font-size: 17px; }
+  .actions .btn--outline { padding: 14px; font-size: 16px; }
+  .btn--pop { box-shadow: 0 6px 0 var(--ink); }
+  .hero .install { align-self: center; font-size: 13px; }
+  .toasts { flex: none; gap: 10px; }
+  .toast { gap: 10px; padding: 12px 14px; border-radius: 16px; box-shadow: 0 12px 28px rgba(90,15,46,.22); }
+  .toast__icon { width: 34px; height: 34px; }
+  .toast__body { font-size: 12px; }
+  .toast--1 { transform: rotate(-1.5deg); }
+  .toast--2 { transform: rotate(1deg); }
+  .toast--3 { transform: none; }
+  .steps-section { gap: 24px; padding-top: 64px; padding-bottom: 32px; }
+  .h2-xl { font-size: 34px; letter-spacing: -1.2px; }
   .steps { grid-template-columns: 1fr; }
-  .step { padding: 24px; }
-  .groups-section { padding-bottom: 72px; }
-  .download__body { padding-top: 200px; padding-bottom: 72px; }
-  .bubble--a { width: 320px; height: 320px; right: -140px; top: -120px; }
+  .step { gap: 12px; padding: 24px; border-radius: 24px; }
+  .step__n { width: 44px; height: 44px; font-size: 20px; }
+  .step h3 { font-size: 24px; letter-spacing: 0; }
+  .step p { font-size: 15px; line-height: 1.5; }
+  .chip { padding: 5px 11px; font-size: 12px; }
+  .groups-section { flex-direction: column; align-items: stretch; gap: 18px; padding-top: 32px; padding-bottom: 64px; }
+  .groups-copy { display: contents; }
+  .h2-lg { font-size: 32px; letter-spacing: -1px; }
+  .groups-copy p { font-size: 16px; line-height: 1.55; }
+  .groups { flex: none; gap: 4px; padding: 14px; border-radius: 24px; }
+  .group { padding: 8px 6px; }
+  .ticks { order: 1; gap: 8px; font-size: 15px; }
+  .download__bubble { top: -130px; width: 240px; height: 240px; margin-left: -120px; opacity: 1; }
+  .download__body { align-items: stretch; gap: 16px; padding-top: 150px; padding-bottom: 56px; }
+  .download h2 { font-size: 44px; letter-spacing: -1.5px; }
+  .download p { font-size: 16px; line-height: 1.5; }
+  .download .install { align-self: stretch; justify-content: space-between; font-size: 13px; }
+  .fine { font-size: 12px; }
+  .bubble--a { width: 280px; height: 280px; right: -110px; top: -90px; }
+  .bubble--b { width: 240px; height: 240px; left: -90px; bottom: -110px; }
+  .bubble--c { display: none; }
 }
 
 /* Download band sits on ink: invert its buttons and install chip */
